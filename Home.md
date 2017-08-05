@@ -2,10 +2,10 @@
 
 ### Fonts List
 
-|Font|Style|Usage|Preview|
-|----|------|-----|-------| 
-|Roboto|`BOLD` `LIGHT` `MEDIUM` `REGULAR` `THIN`|`GoogleFontsLibrary.Roboto(context,FontStyle.REGULAR)`||
-|Roboto Condensed|`REGULAR` `LIGHT` `BOLD`|`GoogleFontsLibrary.RobotoCondenced(context,FontStyle.REGULAR)`||
+|Font|Style|Usage|
+|----|------|-----|
+|Roboto|`BOLD` `LIGHT` `MEDIUM` `REGULAR` `THIN`|`GoogleFontsLibrary.Roboto(context,FontStyle.REGULAR)`|
+|Roboto Condensed|`REGULAR` `LIGHT` `BOLD`|`GoogleFontsLibrary.RobotoCondenced(context,FontStyle.REGULAR)`|
 |Saira|`REGULAR` `LIGHT` `MEDIUM` `BOLD`|`GoogleFontsLibrary.Saira(context,FontStyle.REGULAR)`||
 |Saira Condensed|`BOLD` `LIGHT` `MEDIUM` `REGULAR` `THIN`|`GoogleFontsLibrary.SairaConsensed(context,FontStyle.REGULAR)`||
 |Lato|`REGULAR` `LIGHT` `BOLD`|`GoogleFontsLibrary.Lato(context,FontStyle.REGULAR)`||
