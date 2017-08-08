@@ -18,3 +18,13 @@
 |Sedgwick Ave|`REGULAR`|`GoogleFontsLibrary.SedgwickAve(context,FontStyle.REGULAR)`||
 |Sedgwick Ave Display|`REGULAR`|`GoogleFontsLibrary.SedgwickAveDisplay(context,FontStyle.REGULAR)`||
 |Slabo|`REGULAR`|`GoogleFontsLibrary.Slabo(context,FontStyle.REGULAR)`||
+|Abril Fatface|`REGULAR`|`GoogleFontsLibrary.AbrilFatface(context,FontStyle.REGULAR)`||
+|Anton|`REGULAR`|`GoogleFontsLibrary.Anton(context,FontStyle.REGULAR)`||
+|Bellefair|`REGULAR`|`GoogleFontsLibrary.Bellefair(context,FontStyle.REGULAR)`||
+|Bitter|`BOLD` `REGULAR`|`GoogleFontsLibrary.Bitter(context,FontStyle.REGULAR)`||
+|Courgette|`REGULAR`|`GoogleFontsLibrary.Courgette(context,FontStyle.REGULAR)`||
+|Josefin Sans|`REGULAR` `THIN` `LIGHT` `BOLD`|`GoogleFontsLibrary.JosefinSans(context,FontStyle.REGULAR)`||
+|Lobster|`REGULAR`|`GoogleFontsLibrary.Lobster(context,FontStyle.REGULAR)`||
+|Nunito|`REGULAR` `LIGHT` `BOLD`|`GoogleFontsLibrary.Nunito(context,FontStyle.REGULAR)`|| 
+|Oxygen|`REGULAR` `BOLD` `LIGHT`|`GoogleFontsLibrary.Oxygen(context,FontStyle.REGULAR)`||
+|Permanent Marker|`REGULAR`|`GoogleFontsLibrary.PermanentMarker(context,FontStyle.REGULAR)`||
